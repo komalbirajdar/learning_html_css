@@ -1,0 +1,40 @@
+/*no class only selector h1 h2 for css_types external css */
+h3{
+    color:yellow;
+    background-color:black;
+}
+
+/*p{
+    color:aqua;
+    background-color: black;
+}*/
+
+/* using class selector and id selector for external css for class_id_selector */
+.heading1{
+    colour: red;
+    background-color: aqua;
+    font-size:60px;
+}
+
+.heading2{
+    background-color: blueviolet;
+}
+
+/* for id selector */
+#heading_1{
+    color:bisque;
+    background-color: black;
+}
+
+/* using multiple class selector for para */
+.para1{
+    font-size: 40px;
+}
+
+.para2{
+    background-color: brown;
+}
+
+.para3{
+    color: yellow;
+}
