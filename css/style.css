@@ -3,37 +3,44 @@
     text-transform: uppercase;
     
 }
+
 .t_transform_lowercase{
     text-transform: lowercase;
 }
+
 .t_transform_capitilize{
     text-transform: capitalize;
 }
+
 .t_center{
     text-align: center;
 }
+
 .t_right{
     text-align: right;
 }
+
 .t_decor_over{
-    text
+    text-decoration: overline;
 }
-t_decor_under{
-    text
+
+.t_decor_under{
+    text-decoration: underline;
 }
-t_decor_linethrough{
-    text
+
+.t_decor_linethrough{
+    text-decoration: line-through;
 }
 
 .t_indent{
     text-shadow: 100px;
 }
 
-t_word_space{
+.t_word_space{
     word-spacing:20px;
 }
 
-t_letter_space{
+.t_letter_space{
     letter-spacing: 8px;
 }
 
@@ -54,10 +61,17 @@ t_letter_space{
 }
 
 .b_shadow{
-    width= 200px
-    filter:
+    width= 200px;
+    box-shadow: 8px 10px 20px red;
 }
 
 .d_shadow{
+    width: 400px;
+    filter: drop-shadow(20px 30px 40px green);
 
+}
+
+
+.t_decor{
+    text-decoration: underline overline line-through;
 }

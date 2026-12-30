@@ -1,0 +1,22 @@
+/* solid, dotted, dashed, double, inset, outset, groove*/
+.b_prop1{
+    width: 400px;
+    border: 16px ridge yellow;
+}
+
+.b_prop2{
+    
+    /*border-radius: 200px; or
+    border-radius: 50%*/
+   /* border-top-left-radius: 20px;
+    border-top-right-radius: 100px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 100px;*/
+    border-radius: 20px 100px 20px 100px;
+}
+
+.b_prop3{
+    width: 400px;
+    border: 10px solid blue;
+    border-color: antiquewhite red blue violet;
+}

@@ -1,0 +1,14 @@
+.border1{
+    border: solid red;
+}
+
+.box_model_padding{
+    border:solid red;
+   /* padding: 30px;
+    margin: 100px;*/
+    /*padding-top: 60px;
+    padding-bottom: 100px;
+    padding-left: 60px;
+    padding-right: 60px;*/
+    padding: 40px 80px 40px 80px;
+}
