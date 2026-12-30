@@ -1,4 +1,4 @@
-/*jdh*/
+/*Text-transform properties for uppercase, lowercase, capitialize*/
 .t_transform_uppercase{
     text-transform: uppercase;
     
@@ -12,6 +12,7 @@
     text-transform: capitalize;
 }
 
+/*text_alian property center and right*/
 .t_center{
     text-align: center;
 }
@@ -20,6 +21,7 @@
     text-align: right;
 }
 
+/*Text-decor like linethrought, under, over*/
 .t_decor_over{
     text-decoration: overline;
 }
@@ -32,10 +34,17 @@
     text-decoration: line-through;
 }
 
-.t_indent{
-    text-shadow: 100px;
+/* all in one using class Text-decor like linethrought, under, over*/
+.t_decor{
+    text-decoration: underline overline line-through;
 }
 
+/* indentation for para */
+.t_indent{
+    text-indent: 100px;
+}
+
+/*Letter spacing and word spacing*/
 .t_word_space{
     word-spacing:20px;
 }
@@ -44,34 +53,40 @@
     letter-spacing: 8px;
 }
 
+/*Height for para */
 .t_line_height{
     line-height: 26px;
 }
 
+/*text shadow */
 .t_shadow1{
     color: blue;
-    text-shadow: 3px 7px 7px black;
+    text-shadow: 3px 7px 7px red;
     font-size: 80px;
 }
 
 .t_shadow2{
     color: blue;
-    text-shadow: 3px 7px 7px black; 3px 7px 7px red;
+    text-shadow: 3px 7px 7px black 3px 7px 7px red;
     font-size: 80px;
 }
 
-.b_shadow{
-    width= 200px;
+/*Using box shadow and drop shadow to images(jpg) and png */
+.b_shadow{/*jpge all img allowed*/
+    width: 200px;
+    /*box-shadow: -8px -10px 20px red;*/
     box-shadow: 8px 10px 20px red;
 }
 
-.d_shadow{
+.b_shadow2{/**negative value*/
+    width: 200px;
+    box-shadow: -8px -10px 20px green;
+}
+
+.d_shadow{/*Only png allowed*/
     width: 400px;
-    filter: drop-shadow(20px 30px 40px green);
+    filter: drop-shadow(20px 30px 40px yellow);
 
 }
 
 
-.t_decor{
-    text-decoration: underline overline line-through;
-}

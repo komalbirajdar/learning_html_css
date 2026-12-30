@@ -6,8 +6,11 @@
 }
 
 .radial{
-    height:400px;
-    background: radial-gradient(circle,black, red, green, blue);
+    height:600px;
+    width: 600px;
+    border-radius: 50%;
+    /*here in place of circle we can use elipse circle at center, circle at top lfet*/
+    background: radial-gradient(circle, black, red, green, blue);
     /*background: radial-gradient(circle at left black red green blue);*/
     margin:100px;
 }

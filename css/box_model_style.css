@@ -1,9 +1,9 @@
 .border1{
-    border: solid red;
+    border:6px solid red;
 }
 
 .box_model_padding{
-    border:solid red;
+    border: 6px solid red;
    /* padding: 30px;
     margin: 100px;*/
     /*padding-top: 60px;

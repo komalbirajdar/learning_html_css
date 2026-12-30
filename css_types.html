@@ -15,13 +15,23 @@
             color: green;
             background-color: cadetblue;
         }
+
+        /* for checking priority of inline and !important */
+        .abc{
+            color: pink !important;
+            font-size: 30px !important;
+        }
     </style>
-    <link href="css/style.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet" >
+    
     
 </head>
 <body> 
     <img src="C:/Githubproject/learning_html/Images/flower.jpg" class="d_shadow">
     <img src="C:/Githubproject/learning_html/Images/flower.jpg" alt="flower" class="b_shadow">
+
+    <!-- !important example it has most priority -->
+    <h6 class="abc" style="color:chartreuse; font-size: 90px;">Home sweet home</h6>
 
     <!-- External Css example -->
     <h3>Welcome to pune</h3>
@@ -38,11 +48,11 @@
 
 
     <!-- Inline css example -->
-    <h1 style="color:red">Hello welcome to FCTP </h1>
+    <h1 style="color: red;">Hello welcome to FCTP </h1>
     <h2 style="color:green; background-color:aqua;"> Hello welcome to pimpri </h2> 
 
     <!-- Internal css example -->
-     <h2 style="color:red; backgroud-color:aqua">hello Riya</h2>
+     <h2 style="color:red; background-color:aqua;">hello Riya</h2>
      <h2>hello shivani</h2>
      <h2>Hello sima</h2>
     

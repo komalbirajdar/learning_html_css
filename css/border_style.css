@@ -1,9 +1,10 @@
-/* solid, dotted, dashed, double, inset, outset, groove*/
-.b_prop1{
+/* used to give diffrent border to images*/
+.b_prop1{/*use diff like solid, dotted, dashed, inset, outset, groove here*/
     width: 400px;
     border: 16px ridge yellow;
 }
 
+/*it gives curves to images or circle if we used percentage 50%*/
 .b_prop2{
     
     /*border-radius: 200px; or
@@ -15,8 +16,11 @@
     border-radius: 20px 100px 20px 100px;
 }
 
+/* same we can do here like prop2 */
 .b_prop3{
     width: 400px;
     border: 10px solid blue;
+   /* border-top-color: red;*/
     border-color: antiquewhite red blue violet;
+    box-shadow: 5px 6px 7px greenyellow;
 }
