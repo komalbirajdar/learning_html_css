@@ -1,0 +1,144 @@
+h1{
+    color: red;
+}
+
+h1:hover{
+    background-color: aqua;
+    color: black;
+    font-size: 40px;
+}
+
+p:hover{
+    background-color: black;
+    color: white;
+    
+}
+
+.hello:hover{
+    color: bisque;
+    background-color: blueviolet;
+}
+
+h3:active{
+    color: blue;
+    background-color: palevioletred;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+input:focus{
+    border: 5px solid grey;
+    background-color: violet;
+    color: white;
+
+}
+
+ a:visited{
+    color: yellow;
+ }
+
+ ul{
+    width: 200px;
+    padding: 10px;
+    list-style-type: none;
+    font-weight: 800;
+ }
+
+ li{
+    padding: 10px;
+    border:2px solid #ff0000;
+    border-radius: 10px;
+    margin-bottom: 5px;
+ }
+
+ /*.blue{
+    background-color: blue;
+
+ }
+
+ .yellow{
+    background-color: yellow;
+ }*/
+
+ li:nth-child(odd){
+    background-color: blue;
+ }
+ 
+ li:nth-child(even){
+    background-color: green;
+ }
+
+ li:first-child{
+    background-color: rebeccapurple;
+ }
+
+ li:nth-child(5){
+    background-color: yellow;
+
+ }
+
+ p::first-letter{
+    color: royalblue;
+    font-size: 30px;
+
+ }
+
+ p::first-line{
+    color: bisque;
+    font-size: 30px;
+
+ }
+
+ ::selection{
+    color: red;
+    background-color: pink;
+ }
+
+ .container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 10px;
+ }
+
+.tbox{
+    background-color: blueviolet;
+    border: 3px solid green;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    height: 150px;
+    width: 150px;
+    margin: 50px;
+    color: white;
+    transition: transform 4s ease-in;
+}
+
+.tbox1:hover{
+    transform: translate(50px, 150px);
+    background-color: #ff0000;
+}
+
+.tbox2:hover{
+    transform: translateX(125px);
+}
+
+.tbox3:hover{
+    transform:translateY(400px) ;
+}
+
+.tbox4:hover{
+    transform: rotate(70deg);
+
+}
+
+.tbox5:hover{
+    transform: skewY(70deg);/* can skewX*/
+    
+}
+
+.tbox6:hover{
+    transform: scale(1.5);
+    
+}
